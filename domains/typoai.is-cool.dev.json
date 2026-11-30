@@ -1,0 +1,13 @@
+{
+  "description": "TypoAI is an open-source AI-assisted formatter for preparing polished articles for WeChat and other Chinese content platforms.",
+  "domain": "is-cool.dev",
+  "subdomain": "typoai",
+  "owner": {
+    "repo": "https://github.com/alei413/TypoAI-WeChat-Formatter",
+    "email": "75007716+alei413@users.noreply.github.com"
+  },
+  "record": {
+    "CNAME": "typoai-wechat-global.edgeone.dev"
+  },
+  "proxied": false
+}
