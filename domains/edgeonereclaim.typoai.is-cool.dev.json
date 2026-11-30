@@ -1,0 +1,15 @@
+{
+  "description": "EdgeOne domain ownership verification for the TypoAI open-source project.",
+  "domain": "is-cool.dev",
+  "subdomain": "edgeonereclaim.typoai",
+  "owner": {
+    "repo": "https://github.com/alei413/TypoAI-WeChat-Formatter",
+    "email": "75007716+alei413@users.noreply.github.com"
+  },
+  "record": {
+    "TXT": [
+      "reclaim-1jjt4vcy1er501i7brcq3twkn7iz7ido"
+    ]
+  },
+  "proxied": false
+}
